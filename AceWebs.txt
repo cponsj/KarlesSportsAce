@@ -1,5 +1,5 @@
 VERSION
-acewebs_version=1.2
+acewebs_version=1.3
 ACE ENLACES INTERNACIONAL
 https://www.pimpletv.ru/
 https://search-ace.stream/
